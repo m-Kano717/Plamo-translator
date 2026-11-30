@@ -12,6 +12,19 @@ dist
 dist-ssr
 *.local
 
+# Go
+backend/data/
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# Environment
+.env
+.env.*
+!.env.example
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
